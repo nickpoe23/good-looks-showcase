@@ -1,10 +1,11 @@
-# Good Looks
+<img width="640" height="204" alt="logo_v1" src="https://github.com/user-attachments/assets/e4e9bbbf-aa0f-46a6-a171-2f974517d765" />
 
-**Show us the look you want. We'll find who nearby can do it.**
+# 
 
-Good Looks is a mobile app that matches people with hair stylists, makeup artists, nail
-technicians and tattoo artists. You don't have to scroll through salons and guess from star
-ratings. You upload an inspiration photo, and the app finds nearby professionals whose past work
+**PREPARE TO MOG...**
+
+Good Looks is a mobile app that matches your desired look with nearby hair sylists. You don't have to scroll through salons and guess from star
+ratings. You upload an inspiration photo or prompt your hairstyle and the app finds nearby professionals whose past work
 looks most like it.
 
 > **Status:** in active development, launching first in New York City. Not yet publicly
@@ -15,12 +16,12 @@ looks most like it.
 
 ## How it works
 
-1. **Pick a category and upload a photo.** Choose Hair, Makeup, Nails or Tattoo, then add one
-   to five inspiration photos from your camera or gallery.
+1. **Upload a photo.** Add one inspiration photo showing your desired hairstyle or upload a photo of yourself and prompt your hairstyle using the provided categories.
 2. **Get ranked matches nearby.** The app compares your photos with the portfolio work of
-   businesses around you and returns the closest matches, ranked and pinned on a map.
-3. **Browse and get in touch.** Open a business's profile to see its portfolio, stylists and
-   contact details. You can also explore every business on the map.
+   nearby stylists and returns the closest matches, ranked and pinned on a map.
+3. **Browse and get in touch.** Open a vendor's profile to see its portfolio, stylists and
+   contact details. You can also explore every vendor on the map.
+4. **Book and prepare to mog.** Book your appointment with a stylist directly from their vendor's page and prepare to mog, no account needed.
 
 Businesses don't have to sign up before they appear. Listings are created from open business
 data, and owners can **claim** their listing in the app (under "For businesses") to manage it,
@@ -57,13 +58,14 @@ flowchart LR
   match["Match service<br/>FastAPI + OpenCLIP"]
   jobs["Background jobs<br/>Python"]
 
-  app -- "reads (row-level security)" --> db
+  app -- "reads (RLS)" --> db
+  app -- "read photos" --> storage
   app -- "photo match, claims, edits" --> fn
   web -- "opt-out" --> fn
   fn -- "embed photos" --> match
   fn -- "search, status changes" --> db
   jobs -- "listings, AI drafts, photos" --> db
-  jobs --> storage
+  jobs -- "store photos" --> storage
   jobs -- "screen photos" --> match
 ```
 
