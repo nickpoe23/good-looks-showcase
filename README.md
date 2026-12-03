@@ -129,7 +129,7 @@ a fresh local Supabase.
 
 ## Team
 
-Good Looks is built by Stelio Tanto, a two-person team.
+Good Looks is built by Stelio [Tanto](https://github.com/nickpoe23), a two-person team. 
 
 ## Acknowledgements
 
