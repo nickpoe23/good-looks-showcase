@@ -38,7 +38,7 @@ or **remove** it (removing needs no account).
 | **Booking** | Hands off to the business's own website | In-app booking, calendar sync, push confirmations |
 | **Search** | Owners find their listing by name or postcode | Customer search by service, style or name |
 
-Good Looks is free for both customers and businesses, and claiming a listing costs nothing.
+<img width="38" height="69" alt="woman" src="https://github.com/user-attachments/assets/eb838bc5-42f1-42ef-8b08-b52b911c1ac3" />  Good Looks is free for both customers and businesses, and claiming a listing costs nothing.
 
 ## Architecture
 
