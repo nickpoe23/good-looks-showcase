@@ -1,6 +1,6 @@
 <img width="640" height="204" alt="logo_v1" src="https://github.com/user-attachments/assets/e4e9bbbf-aa0f-46a6-a171-2f974517d765" />
 
-**PREPARE TO MOG...**
+✂️ **MOG NOW** ✂️
 
 Good Looks is a mobile app that matches your desired look with nearby hair stylists. You don't have to scroll through salons and guess from star
 ratings. You upload an inspiration photo and the app finds nearby professionals whose past work
