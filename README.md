@@ -1,11 +1,9 @@
 <img width="640" height="204" alt="logo_v1" src="https://github.com/user-attachments/assets/e4e9bbbf-aa0f-46a6-a171-2f974517d765" />
 
-# 
-
 **PREPARE TO MOG...**
 
-Good Looks is a mobile app that matches your desired look with nearby hair sylists. You don't have to scroll through salons and guess from star
-ratings. You upload an inspiration photo or prompt your hairstyle and the app finds nearby professionals whose past work
+Good Looks is a mobile app that matches your desired look with nearby hair stylists. You don't have to scroll through salons and guess from star
+ratings. You upload an inspiration photo and the app finds nearby professionals whose past work
 looks most like it.
 
 > **Status:** in active development, launching first in New York City. Not yet publicly
@@ -16,12 +14,12 @@ looks most like it.
 
 ## How it works
 
-1. **Upload a photo.** Add one inspiration photo showing your desired hairstyle or upload a photo of yourself and prompt your hairstyle using the provided categories.
+1. **Upload a photo.** Add one inspiration photo showing your desired hairstyle.
 2. **Get ranked matches nearby.** The app compares your photos with the portfolio work of
    nearby stylists and returns the closest matches, ranked and pinned on a map.
 3. **Browse and get in touch.** Open a vendor's profile to see its portfolio, stylists and
    contact details. You can also explore every vendor on the map.
-4. **Book and prepare to mog.** Book your appointment with a stylist directly from their vendor's page and prepare to mog, no account needed.
+4. **Book and prepare to mog.** Book through the business's own website or contact them directly, then prepare to mog. Booking inside the app is planned.
 
 Businesses don't have to sign up before they appear. Listings are created from open business
 data, and owners can **claim** their listing in the app (under "For businesses") to manage it,
@@ -31,7 +29,7 @@ or **remove** it (removing needs no account).
 
 | | Today | Planned |
 | --- | --- | --- |
-| **Photo match** | Category plus inspiration photos, search radius, ranked matches on the map | Better ranking from attributes such as hair length, cut, texture and color; calibrated match scores |
+| **Photo match** | Category plus inspiration photos, search radius, ranked matches on the map | Better ranking from attributes such as hair length, cut, texture and color; calibrated match scores; prompting a hairstyle on a photo of yourself |
 | **Map and profiles** | Nearby businesses on a custom dark map, real portfolio photos, stylist profiles | Availability on profiles |
 | **For businesses** | Claim with phone verification, edit the profile, add stylists, remove the listing | Upload photos yourself |
 | **Opt-out** | Remove a listing on the web without an app or an account | |
@@ -142,4 +140,5 @@ Good Looks is built by Stelio [Tanto](https://github.com/nickpoe23), a two-perso
 
 ## License
 
-Copyright © 2026 the Good Looks team. All rights reserved. This README is public for information only.
+Copyright © 2026 the Good Looks team. All rights reserved. The application source code is proprietary and not licensed for use,
+copying or distribution. This README is public for information only.
